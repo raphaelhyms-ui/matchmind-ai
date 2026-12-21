@@ -1,12 +1,10 @@
 
-from flask import Flask, render_template
+import os
 
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-    return render_template("index.html")
-
-if __name__ == "__main__":
-    app.run()
+class Config:
+    SECRET_KEY = os.getenv("SECRET_KEY", "matchmind-dev-key")
+    DEBUG = os.getenv("DEBUG", "False").lower() == "true"
+    SPORTS_API_KEY = os.getenv("SPORTS_API_KEY", "")
+    SPORTS_API_URL = os.getenv("SPORTS_API_URL", "")
+    
     
