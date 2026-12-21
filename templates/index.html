@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatchMind AI</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+        }
+        h1 { color: #38bdf8; }
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border-radius: 8px;
+        }
+        button {
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 MatchMind AI</h1>
+        <p>Analyse intelligente des matchs sportifs</p>
+
+        <form>
+            <select name="sport">
+                <option>Football</option>
+                <option>Basketball</option>
+                <option>Tennis</option>
+                <option>Volleyball</option>
+                <option>Baseball</option>
+            </select>
+
+            <input type="text" placeholder="Première équipe ou joueur" required>
+            <input type="text" placeholder="Deuxième équipe ou joueur" required>
+
+            <button type="button">ANALYSER LE MATCH</button>
+        </form>
+
+        <p>Les prédictions sont indicatives et non garanties.</p>
+    </div>
+</body>
+</html>
